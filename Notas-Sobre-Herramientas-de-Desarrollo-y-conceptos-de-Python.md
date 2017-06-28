@@ -40,3 +40,6 @@ De las PEPs mas interesantes se rescatan las siguientes.
 ## PEP257
 [Convencion para las Docstrings](https://www.python.org/dev/peps/pep-0257/) Define que informacion debe ir en las docstrings.
 
+# Markdown y reStructuredText
+Son lenguages simplificados, casi una sintaxis, que permiten la escritura de un texto enriquecido. Por ejemplo esta pagina ha sido escrita con Markdown.
+
